@@ -26,7 +26,7 @@ Preferences > Package settings > Package control  > Settings user
 }
 </pre>
 
-Config Beautifier Settings
+## Config Beautifier Settings
 
 Preferences > Package Settings > JSFormat > Settings User
 <pre>
