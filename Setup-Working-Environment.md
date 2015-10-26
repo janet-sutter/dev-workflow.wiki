@@ -34,7 +34,11 @@ https://github.com/aanand/git-up
 ## Create a project folder
 Create a myApp folder for all your codelab work:
 mkdir myApp && cd myApp 
-Git clone repository
+
+## Git clone repository
+<pre>
+git clone <<repo>>
+</pre>
 
 ## Start the server
 Run a Grunt task to create a local, Node-based http server on localhost:9000 (or 127.0.0.1:9000 for some configurations) by typing:
