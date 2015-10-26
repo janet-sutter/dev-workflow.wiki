@@ -37,7 +37,7 @@ mkdir myApp && cd myApp
 
 ## Git clone repository
 <pre>
-git clone <<repo>>
+git clone 
 </pre>
 
 ## Start the server
