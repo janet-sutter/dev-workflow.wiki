@@ -40,8 +40,8 @@
 * No unnecessarily duplicated logic.
 * Handle NULL And Empty Object Scenarios.
 * Code does not contain leftovers like console logs, commented code blocks, etc.
-
 * Code properly documented where needed.
+* There are tests for the proposed functionality and all passed.
 * Code passes jshint without errors.
 
 
