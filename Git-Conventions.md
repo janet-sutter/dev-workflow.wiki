@@ -1,6 +1,5 @@
 We are going to be using git flow mechanism within our repository management, for this purpose we have to branches in each project, master and develop.The master branch stores the official release history, and the develop branch serves as an integration branch for features. The workflow is described as follows:
  
-
 ## 1. Clone repository
 Clone repository to a local folder in your computer and checkout develop branch.
 <pre>
@@ -31,5 +30,14 @@ Push your changes to repository with the following command
 </pre>
 ## 6. Open a pull request
 When you completed a feature or a user story open up a pull request to merge your feature branch with develop once is code reviewed and approved. 
+
+Go to the repository page on github. And click on "Pull Request" button in the repo header.
+
+In the base branch select develop from the drop down menu, we always want to create a pull request to this development branch, not to master.
+
+Compare and review your changes, here you can review all comments made on commits, identify which files changed, and get a list of contributors to your branch. when ready leave a description about the changes your branch contributes, click the create pull request button.
+
+The pull request is sent immediately. You're taken to the main pull request discussion and review page.
+After your pull request is sent, any new commits pushed to your branch will automatically be added to the pull request. This is especially useful if you need to make more changes suggested by your code reviewer.
 
 
