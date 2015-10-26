@@ -2,7 +2,7 @@
 
 https://sublime.wbond.net/installation#st3
 
-## Installed recommended packages
+## Install recommended packages
 
 Preferences > Package settings > Package control  > Settings user
 <pre>
