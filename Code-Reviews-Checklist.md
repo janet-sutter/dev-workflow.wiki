@@ -27,7 +27,7 @@
 ## Accessibility 
 
 * Page has a proper outline (H1-H6 order). 
-* Alt attributes exist on all <img> elements. 
+* Alt attributes exist on all img elements. 
 * Tabindex order is logical and intuitive. 
 
 
