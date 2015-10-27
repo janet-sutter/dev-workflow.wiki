@@ -40,7 +40,8 @@ mkdir myApp && cd myApp
 git clone 
 </pre>
 
-## Install dependencies<pre>
+## Install dependencies
+<pre>
 npm install
 bower install
 </pre>
