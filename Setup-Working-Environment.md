@@ -32,7 +32,7 @@ npm install --global yo bower grunt-cli
 ## Install an AngularJS generator
 Install generator-angular using this command:
 <pre>
-npm install --global generator-angular@0.11.1
+npm install --global generator-angular
 </pre>
 ## Install Git up
 https://github.com/aanand/git-up
