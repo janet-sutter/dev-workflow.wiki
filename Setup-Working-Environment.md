@@ -7,7 +7,7 @@ For setting up your working environment the following tools, libs and frameworks
 * Git-up
 
 ## Install node
-If you need to upgrade or install Node, the easiest way is to use an installer for your platform. Download the appropriate installer for your current operative system from [NodeJS website](https://nodejs.org/download/).
+If you need to upgrade or install Node, the easiest way is to use an installer for your platform. Download the appropriate installer for your current operative system from [NodeJS website](https://nodejs.org).
 
 ## Install/update npm
 <pre>
