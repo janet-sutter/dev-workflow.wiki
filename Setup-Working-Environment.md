@@ -40,6 +40,11 @@ mkdir myApp && cd myApp
 git clone 
 </pre>
 
+## Install dependencies<pre>
+npm install
+bower install
+</pre>
+
 ## Start the server
 Run a Grunt task to create a local, Node-based http server on localhost:9000 (or 127.0.0.1:9000 for some configurations) by typing:
 <pre>
