@@ -13,6 +13,7 @@ import urllib.request,os,hashlib; h = '2915d1851351e5ee549c20394736b442' + '8bc5
 ## Install recommended packages
 
 Preferences > Package settings > Package control  > Settings user
+Copy and paste the following configuration and save the file.
 <pre>
 {
    "installed_packages":
@@ -28,7 +29,7 @@ Preferences > Package settings > Package control  > Settings user
       "Theme - Spacegray"
    ],
    "repositories":
-   [## 
+   [ 
       "https://github.com/jdc0589/JsFormat"
    ]
 }
