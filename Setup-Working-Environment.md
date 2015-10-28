@@ -35,7 +35,14 @@ Install generator-angular using this command:
 npm install --global generator-angular
 </pre>
 ## Install Git up
-https://github.com/aanand/git-up
+https://github.com/aanand/git-up 
+You need to install ruby and ruby 
+<pre>
+sudo apt-get install ruby
+sudo apt-get install ruby-dev
+sudo apt-get install rubygems-integration
+sudo gem install git-up 
+</pre>
 
 ## Create a project folder
 Create a myApp folder for all your codelab work:
