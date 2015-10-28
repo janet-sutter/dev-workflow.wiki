@@ -9,7 +9,7 @@ For setting up your working environment the following tools, libs and frameworks
 ## Install node
 If you need to upgrade or install Node, the easiest way is to use an installer for your platform. Download the appropriate installer for your current operative system from [NodeJS website](https://nodejs.org).
 
-If using linux run
+If using linux run:
 <pre>
 sudo apt-get install nodejs
 sudo apt-get install npm
@@ -35,8 +35,9 @@ Install generator-angular using this command:
 npm install --global generator-angular
 </pre>
 ## Install Git up
-https://github.com/aanand/git-up 
-You need to install ruby and ruby 
+https://github.com/aanand/git-up
+
+You need to install ruby and ruby gems 
 <pre>
 sudo apt-get install ruby
 sudo apt-get install ruby-dev
